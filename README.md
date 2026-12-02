@@ -299,6 +299,4 @@ The SARSA control algorithm was successfully implemented using the Gymnasium Fro
 From this experiment, it can be inferred that SARSA is an on-policy reinforcement learning algorithm that learns from the actions actually selected by the agent.Initially, the Q-table contains zero values because the agent has no prior knowledge of the environment. During training, the Q-values are gradually updated based on the rewards received from the environment.The epsilon-greedy strategy helps the agent balance exploration and exploitation. At the beginning of training, a high epsilon value encourages exploration of different actions. As epsilon decreases, the agent increasingly selects actions with higher Q-values.The final Q-table represents the learned action values, while the state-value function represents the estimated value of each state. The learned policy selects the action with the highest Q-value for each state.Therefore, the experiment demonstrates that SARSA can learn an effective control policy through repeated interaction with an environment without being explicitly given the correct path to the goal.
 
 
-```
----
 
